@@ -1,0 +1,1 @@
+Op 18 september ben ik bij de studenten gaan zitten waar ik de week ervoor had geholpen. Ik heb de progressie bekeken en het zag er goed uit!
