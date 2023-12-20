@@ -14,6 +14,11 @@ Ook heb ik toen met de studenten besproken hoe zij hier mee aan de slag gaan en 
 
 
 ## Issues
+Meerdere studenten zijn naar mij toe gekomen om feedback te vragen over hun code. Hierbij heb ik uitgelegd wat zij anders konden doen om hun code te verbeteren. Een mooi voorbeeld hiervan is deze issue in de link hieronder. 
+
+https://github.com/rileyesther/fix-the-flow-interactive-website/issues/2
+
+In deze issue heb ik mondeling uitgelegd hoe zij de code het beste kon schrijven, vervolgens heb ik een issue aangemaakt waarbij ik mijn uitleg samen heb gevat met een link naar de Flexbox playground. Hierdoor kon zij volgende keer zelf uitzoeken hoe zij de gemaakte code met flexbox op de juiste manier naast elkaar kan zetten.
 
 
 ## Kampvuursessie
