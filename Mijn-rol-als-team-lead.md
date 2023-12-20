@@ -21,7 +21,7 @@ https://github.com/rileyesther/fix-the-flow-interactive-website/issues/2
 In deze issue heb ik mondeling uitgelegd hoe zij de code het beste kon schrijven, vervolgens heb ik een issue aangemaakt waarbij ik mijn uitleg samen heb gevat met een link naar de Flexbox playground. Hierdoor kon zij volgende keer zelf uitzoeken hoe zij de gemaakte code met flexbox op de juiste manier naast elkaar kan zetten.
 
 
-## Kampvuursessie
+## Kampvuursessie 🔥 
 
 ## Wat ging er goed? 
 Tijdens mijn rol als Teamlead heb ik de eerstejaars studenten begeleid met hun projecten door mee te denken, vragen te beantwoorden en te helpen met code. 
