@@ -3,3 +3,9 @@ Op maandag 11 september heb ik de eerstejaars ondersteund met het bedenken van e
 Uiteindelijk hebben de studenten in hun groepje hun schetsen naast elkaar gelegd en heb ik hen gevraagd of zij hun favoriete schets van zichzelf konden presenteren aan de andere studenten. Hier ben ik op doorgegaan door vervolgens de schetsen te verwisselen zodat zij bij de ander ook een favoriet konden kiezen, door deze aanpak werden een aantal schetsen geëlimineerd. Hierdoor werd de keuze voor makkelijk gemaakt en hebben zij een ontwerp gekozen die zij graag uit wilde werken. 
 
 Vervolgens heb ik ze uitgelegd hoe ik te werk ga als ik een breakdown schets maak en heb ik voorbeelden laten zien.
+
+### Issues
+
+
+### Kampvuursessie
+## Wat ging er goed? 
