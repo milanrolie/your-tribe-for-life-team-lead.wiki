@@ -26,7 +26,7 @@ Wat goed ging is dat
 
 ## Wat ging er minder goed?
 
-Ik had meer issues aan kunnen maken om bewijslast te verzamelen, ik heb meestal vragen beantwoord door de studenten te helpen op hun computer.
+Ik had meer issues aan kunnen maken om bewijslast te verzamelen, ik heb meestal vragen beantwoord door de studenten te helpen op hun computer. Ook had ik meer aan de studenten kunnen vragen, ik heb gemerkt dat het voor de meeste studenten spannend was om vragen te stellen over hun code, dit had ik meer kunnen pushen. 
 
 
 
