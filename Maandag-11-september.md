@@ -4,8 +4,25 @@ Uiteindelijk hebben de studenten in hun groepje hun schetsen naast elkaar gelegd
 
 Vervolgens heb ik ze uitgelegd hoe ik te werk ga als ik een breakdown schets maak en heb ik voorbeelden laten zien.
 
+
+### Project board
+Samen met de studenten heb ik voor het project de Hallen nieuwe user stories in het project board gezet aan de hand van feedback van de opdrachtgever en nieuwe ideeën van de studenten zelf. Hierbij hebben wij gekeken naar verschillende websites die gemaakt zijn voor de Hallen. 
+
+
 ### Issues
 
 
 ### Kampvuursessie
+
 ## Wat ging er goed? 
+Tijdens mijn rol als Teamlead heb ik de eerstejaars studenten begeleid met hun projecten door mee te denken, vragen te beantwoorden en te helpen met code. 
+
+
+Wat goed ging is dat 
+
+## Wat ging er minder goed?
+
+Ik had meer issues aan kunnen maken om bewijslast te verzamelen, ik heb meestal vragen beantwoord door de studenten te helpen op hun computer.
+
+
+
