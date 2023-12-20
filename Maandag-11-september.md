@@ -6,7 +6,11 @@ Vervolgens heb ik ze uitgelegd hoe ik te werk ga als ik een breakdown schets maa
 
 
 ### Project board
-Samen met de studenten heb ik voor het project de Hallen nieuwe user stories in het project board gezet aan de hand van feedback van de opdrachtgever en nieuwe ideeën van de studenten zelf. Hierbij hebben wij gekeken naar verschillende websites die gemaakt zijn voor de Hallen. 
+Samen met de studenten heb ik voor het project de Hallen nieuwe user stories in het project board gezet aan de hand van feedback van de opdrachtgever en nieuwe ideeën van de studenten zelf. Hierbij hebben wij gekeken naar verschillende websites die gemaakt zijn voor de Hallen.
+
+https://github.com/fdnd-agency/de-hallen/issues/1 
+
+Ook heb ik toen met de studenten besproken hoe zij hier mee aan de slag gaan en wat hun ideeën zijn om deze user stories te realiseren.
 
 
 ### Issues
